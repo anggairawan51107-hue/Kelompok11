@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk Kelompok 11 - Tema forest</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url("https://tse2.mm.bing.net/th/id/OIP.ZsbhE8kCIVNDaxQDxLCJmQHaE9?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3") no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      background-color: rgba(12, 73, 10, 0.4);
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+    .nav-btn {
+      background-color: #fff;
+      color: #074707;
+      text-decoration: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .nav-btn:hover {
+      background-color: #363597;
+      color: white;
+    }
+    .page {
+      position: absolute;
+      top: 100px;
+      left: 0;
+      right: 0;
+      opacity: 0;
+      transform: translateY(30px);
+      visibility: hidden;
+      transition: opacity 0.6s ease, transform 0.6s ease, visibility 0.6s ease;
+      padding: 40px;
+      background-color: rgba(0,0,0,0.7);
+      margin: 20px;
+      border-radius: 10px;
+      display: flex;              /* aktifkan flexbox */
+      flex-direction: column;     /* susun vertikal */
+      align-items: center;        /* rata tengah horizontal */
+      text-align: center;         /* teks di tengah */
+    }
+    .page.active {
+      opacity: 1;
+      transform: translateY(0);
+      visibility: visible;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;     /* susun gambar & teks vertikal */
+      align-items: center;        /* rata tengah horizontal */
+      justify-content: center;    /* rata tengah vertikal */
+      text-align: center;         /* teks di tengah */
+      background: rgba(5, 82, 18, 0.3);
+      border: 2px solid #160202;
+      border-radius: 10px;
+      padding: 18px;
+      margin: 15px 0;
+      max-width: 599px;
+    }
+    .card img.foto, .foto-produk {
+      width: 270px;
+      height: 220px;
+      border-radius: 28px;
+      margin-bottom: 25px;
+      object-fit: cover;
+    }
+    .checkout-btn {
+      background-color: #2b23a1;
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 500px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 100px;
+    }
+    .checkout-btn:hover {
+      background-color: #074707;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Produk Kelompok 11</h1>
+    <nav>
+      <button class="nav-btn" onclick="showPage('beranda')">Beranda</button>
+      <button class="nav-btn" onclick="showPage('logo')">Logo Produk</button>
+      <button class="nav-btn" onclick="showPage('anggota')">Anggota</button>
+      <button class="nav-btn" onclick="showPage('produk')">Produk</button>
+      <button class="nav-btn" onclick="showPage('keunggulan')">Keunggulan</button>
+      <button class="nav-btn" onclick="showPage('kontak')">Kontak</button>
+    </nav>
+  </header>
+
+  <!-- Halaman Beranda -->
+  <section id="beranda" class="page">
+    <h2>Selamat Datang di Website Kelompok 11</h2>
+    <div class="card">
+      <p>Website ini dibuat oleh Kelompok 11 dengan tema <b>forest</b>. 
+      Kami dari kelompok 11 dengan bangga mempersembahkan produk inovatif kami. 
+      Halaman ini adalah ruang dimana ide, kerja keras kelompok, dan kreativitas
+      kami bersatu menjadi produk yang siap menjadi hiasan.</p>
+      <p>Gunakan menu navigasi di atas untuk berpindah halaman dengan mudah.</p>
+    </div>
+  </section>
+
+  <!-- Halaman Logo Produk -->
+  <section id="logo" class="page">
+    <h2>Logo Produk Kelompok 11</h2>
+    <div class="card">
+      <img src="logo.jpg" class="foto-produk">
+      <p>Logo ini melambangkan tema <b>forest</b> yang menjadi identitas produk kami. 
+      Dengan nuansa hijau alami, logo mencerminkan semangat ramah lingkungan dan kreativitas kelompok.</p>
+    </div>
+  </section>
+
+
+  <!-- Halaman Anggota -->
+  <section id="anggota" class="page">
+    <h2>Anggota Kelompok 11</h2>
+    <div class="card"><img src="yuyun.jpg" alt="Foto Yuyun" class="foto"><h3>Yuyun</h3><p>Kelas: XDKV</p></div>
+    <div class="card"><img src="paris.jpg" alt="Foto Faris" class="foto"><h3>Faris</h3><p>Kelas: XDKV</p></div>
+    <div class="card"><img src="faarih.jpg" alt="Foto ahmad" class="foto"><h3>ahmad</h3><p>Kelas: XTKJ</p></div>
+    <div class="card"><img src="diks.jpg" alt="Foto andika" class="foto"><h3>andika</h3><p>Kelas: XTKJ</p></div>
+    <div class="card"><img src="reisa.jpg" alt="Foto reisa" class="foto"><h3>reisa</h3><p>Kelas: XMPLB B</p></div> 
+    <div class="card"><img src="zaki.jpg" alt="Foto zaki" class="foto"><h3>zaki</h3><p>Kelas: XMPLB B</p></div> 
+    <div class="card"><img src="risqa.jpg" alt="Foto riska" class="foto"><h3>risqa</h3><p>Kelas: XPM A</p></div> 
+    <div class="card"><img src="dinda.jpg" alt="Foto dinda" class="foto"><h3>dinda</h3><p>Kelas: XMPLB A</p></div>
+    <div class="card"><img src="opiu.jpg" alt="Foto risma" class="foto"><h3>risma</h3><p>Kelas: XPM B</p></div>
+    <div class="card"><img src="ilham.jpg" alt="Foto ilham" class="foto"><h3>ilham</h3><p>Kelas: XPM B</p></div>    
+     <!-- dst... -->
+  </section>
+
+  <!-- Halaman Produk -->
+  <section id="produk" class="page">
+    <h2>Produk Kami</h2>
+    <div class="card">
+      <img src="produk1.jpg"Foto cermin daun kelaras" class="foto-produk">
+      <h3>cermin daun kelaras</h3>
+    <div class="harga">Rp25.000</div>
+            <a href="https://wa.me/62881011643337?text=Halo%20saya%20ingin%20membeli%20cermin%20daun%20kelaras" class="btn">
+              <button class="checkout-btn">Checkout</button>
+    </div>
+    <div class="card">
+        <img src="produk2.jpg"pot bunga bambu" class="foto-produk">
+        <h3>cermin daun kelaras</h3>
+    <div class="harga">Rp25.000</div>
+            <a href="https://wa.me/62881011643337?text=Halo%20saya%20ingin%20membeli%20pot%20bunga%20bambu%" class="btn">
+              <button class="checkout-btn">Checkout</button>
+    </div>
+  </section>
+
+  <!-- Halaman Keunggulan -->
+  <section id="keunggulan" class="page">
+    <h2>Keunggulan</h2>
+    <div class="card">
+      <ul>
+        <li>Produk cermin dan pot bunga dari bambu memiliki keunggulan utama pada perpaduan estetika alami yang elegan dan sifatnya yang ramah lingkungan.
+            Serat khas bambu memberikan sentuhan minimalis, hangat, dan bernuansa tropis yang mampu mempercantik berbagai konsep dekorasi ruangan. Selain visualnya yang memikat, 
+            bambu juga terkenal dengan daya tahannya yang kuat, berbobot ringan, serta lebih berkelanjutan dibandingkan material plastik atau kayu keras karena masa pertumbuhannya yang sangat cepat. 
+            Dengan memilih cermin dan pot bunga berbahan bambu, Anda tidak hanya mendapatkan dekorasi rumah yang kokoh dan tahan lama, tetapi juga turut berkontribusi dalam mendukung gaya hidup hijau yang ramah bumi.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Halaman Kontak -->
+  <section id="kontak" class="page">
+    <h2>Kontak Kami</h2>
+    <div class="card">
+      <p>Email: kelompok11@gmail.com</p>
+      <p>Lokasi: Bogor, Jawa Barat</p>
+      <p>nomor hp : 0881011643337</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Disusun oleh Kelompok 11</p>
+  </footer>
+
+  <script>
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+      });
+      document.getElementById(pageId).classList.add('active');
+    }
+    // default tampilkan halaman beranda
+    showPage('beranda');
+  </script>
+</body>
+</html>
